@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        .box {
+            height: 133px;
+            width: 80vw;
+            margin: 3px;
+            padding: 3px;
+            border: 2px solid black;
+        }
+
+        .box1 {
+            background-color: aqua;
+            /* position: sticky;
+            top: 0px; */
+            position: absolute;
+            top: 0px;
+            left: 1px;
+        }
+        
+        .box2 {
+            background-color: azure;
+            /* position: relative; */
+            /* left: 32px; */
+            /* right: 2px; */
+            /* z-index: 1; */
+            /* top: 232px; */
+            /* bottom: 21px; */
+            
+        }
+
+        .box3 {
+            background-color: antiquewhite;
+            /* position: fixed;
+            bottom: 0px;
+            left: 8vw;
+            height: 111px; */
+        }
+
+        .box4 {
+            background-color: purple;
+        }
+
+        .perent {
+            padding: 3px;
+            margin: 34px;
+            border: 2px solid purple;
+            /* exeptioin: transform,filter,or perspective properties can also make an element appear as positioned  */
+            /* transform: translate(0); */
+            /* filter: invert(0); */
+            /* perspective: 0em; */
+            
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="perent">
+
+        <div class="box1 box"></div>
+        <div class="box2 box"></div>
+        <div class="box3 box"></div>
+        <div class="box4 box"></div>
+    </div>
+</body>
+
+</html>

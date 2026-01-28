@@ -1,0 +1,64 @@
+body{
+    background-color: red;
+}
+/* no need to use only scree and because this is a :default in the media query */
+/* @media only screen and (max-width:455px){
+    body{
+        background-color: blue;
+    }
+} */
+@media (max-width:  456px){
+    body{
+        background-color: black;
+    }
+    .boxes{
+        flex-direction: column;
+    }
+}
+@media (orientation: landscape){
+    body{
+        border: 2px solid purple;
+    }
+}
+/* this is a use of and  */
+/* @media (max-width: 720px) and (min-width:466px){
+    body{
+        background-color: white;
+    }
+}
+     */
+     /* This is a use case of min  */
+     /* min means jyare 455px thi upr hoy tyare a use karo and jyare min anathi niche jaye atle je color pela hato ane use karo  */
+/* @media (min-width: 455px){
+    body{
+        background-color: blue;
+    }
+} */
+/* 
+this for a dark color 
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #000;
+        color: #fff;
+    }
+}
+/* for using your website like print */
+/* @media print {
+    body {
+        background: white;
+        color: black;
+    }
+} */ 
+
+/* BOXES */
+.boxes{
+    display: flex;
+}
+.box{
+    width: 344px;
+    height: 344px;
+    background-color: steelblue;
+    margin: 3px;
+    padding: 3px;
+    
+}

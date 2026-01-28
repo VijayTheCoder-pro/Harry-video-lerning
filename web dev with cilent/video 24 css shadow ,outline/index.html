@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadows and outline</title>
+    <style>
+        .box {
+            border: 2px solid black;
+            padding: 34px;
+            box-shadow: 5px 15px 5px rgb(70, 237, 70);
+        }
+
+        .box1 {
+            text-shadow: 4px 4px 1px rgb(223 104 209);
+            outline: 2px solid red;
+            text-shadow: 4px 4px 1px rgb(223 104 209);
+            outline: 2px solid black;
+            border: 2px solid green;
+            outline-offset: 4px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        I am a box
+    </div>
+    <!-- <div class="box1"> -->
+    <!-- I am another box -->
+    <!-- </div> -->
+    <p class="box1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam inventore facilis porro assumenda
+        corrupti ratione quidem earum quasi, blanditiis, sed, iusto illo similique necessitatibus sunt odio totam sint
+        reprehenderit cumque voluptas perspiciatis magni rem.\ </p>
+</body>
+
+</html>

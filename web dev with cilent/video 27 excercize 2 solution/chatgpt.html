@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: gray;
+            padding: 40px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* CARD */
+        .card{
+            background-color: white;
+            width: 200px;
+            border-radius: 10px;
+            padding-bottom: 20px;
+        }
+
+        /* IMAGE */
+        .image{
+            padding: 6px;
+        }
+
+        .image img{
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        /* CAPSULE TAGS */
+        .capsule{
+            padding: 0 12px;
+        }
+
+        .capsule span{
+            display: inline-block;
+            border: 1px solid lightgray;
+            border-radius: 20px;
+            font-size: 9px;
+            padding: 3px 8px;
+            margin-right: 5px;
+            color: #333;
+        }
+
+        /* CONTENT */
+        .content{
+            padding: 10px 12px;
+        }
+
+        .content h2{
+            font-size: 15px;
+            margin-bottom: 6px;
+        }
+
+        .content p{
+            font-size: 12px;
+            color: #555;
+        }
+
+        /* BUTTON */
+        .button-box{
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .button-box button{
+            background-color: lightblue;
+            color: blue;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 11px;
+            cursor: pointer;
+        }
+
+        .button-box button:hover{
+            background-color: rgb(173, 216, 230);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="image">
+            <img src="card.jpg" alt="card image">
+        </div>
+
+        <div class="capsule">
+            <span>Nature</span>
+            <span>Lake</span>
+        </div>
+
+        <div class="content">
+            <h2>Vijay</h2>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Quidem voluptas minus voluptatem.
+            </p>
+        </div>
+
+        <div class="button-box">
+            <button>Read More</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

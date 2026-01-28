@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css selector</title>
+    <style>
+        /* Element selector */
+        /* div{
+            background-color: red; 
+       } */
+        /* class selector */
+        /* .red{
+            background-color: red;
+        } */
+        /* Id selector */
+        #green{
+            background-color: green;
+        }
+        /* child selector */
+        div > p{
+            background-color: brown;
+            color: blue;
+        }
+        /* decendant selector */
+        div p {
+            background-color: brown;
+            color: blue;
+        }
+        /* Universol selector */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* pseudo Selector */ 
+        a:visited{
+            color: yellow;
+        }
+        a:link{
+            color: green;
+        }
+        a:active{
+            background-color: red;
+        }
+        a:hover{
+            background-color: blueviolet;
+        }
+        p:first-child{
+            background: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="one">
+        <p>i am first</p>
+        <p>i am second</p>
+    </main>
+    <div class="red">
+        i'm div
+        <article>
+            <p>this is another para inside article</p>
+        </article>
+        <p>i'm para inside div</p>
+    </div>
+    <div id="green">
+        i'm another div
+    </div>
+    <a href="https://www.google.com"> Go to google</a>
+    <a href="https://www.Facebook.com"> Go to Facebook</a>
+</body>
+
+</html>

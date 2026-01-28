@@ -1,0 +1,43 @@
+/* globle variable */
+:root{
+
+    --firstcolor:lightgreen;
+    /* --seccolor:lightblue; */
+}
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+/* nav */
+
+.nav{
+    background-color: var(--firstcolor);
+    /* background-color: lightgray; */
+}
+ul{
+    display: flex;
+}
+ul li{
+    list-style: none;
+    padding: 34px;
+}
+ul li:first-child{
+    /* this is a local variable */
+    /* last in first out */
+    /* --seccolor: yellow; */
+    background-color: var(--seccolor);
+    /* jyare color kyae pan define n hoy tyare apne apni rite color rakhi sakia chia */
+    background-color: var(--seccolor,red);
+}
+
+
+/* paragraph */
+div p{
+    background-color: blueviolet;
+    padding: 23px;
+}
+::selection{
+    background-color: green;
+    color: yellow;
+}

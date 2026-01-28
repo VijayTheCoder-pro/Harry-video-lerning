@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display property</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+        border: 2px solid blue;
+        background-color: aqua;
+        /* display: inline; */
+        display: inline-block;
+        /* display: hidden; */
+        /* visibility: hidden; */
+        padding: 45px;
+        margin: 34px;
+    }
+    .container1{
+            /* display: none; */
+            /* visibility: hidden; */
+        }
+        span{
+            border: 2px solid red;
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="container container1">
+        i am a box
+    </div>
+    <div class="container">
+        i am anothor box
+    </div>
+    <span>i am a good</span>    
+    <span>i am another span</span>    
+</body>
+</html>
